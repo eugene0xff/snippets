@@ -1,17 +1,17 @@
-# kata "Problems with deletions"
+# Exercise - Problems with deletions
 text:
 ```  
-words words words              
+words words words
 text text text
 new_text new_text new_text
 new_new_text new_new_text new_new_text
 ```
 
-kata:
-- ESC
-- `gg`, `dw`, `dw`, `u`, `u`
-- `gg`, `d2w`, `u`
-- `gg`, `dw`, `dw`, `U`
-- `2gg`, `dd`, `u`
-- `3gg`, `2dd`, `u`
-- `3gg`, `dd`, `dd`, `"2p`, `"1p`
+exercise:
+- Esc
+- `gg` (`1G`), `dw`, `dw`, `u`, `u`
+- `gg` (`1G`), `d2w`, `u`
+- `gg` (`1G`), `dw`, `dw`, `U`
+- `2gg` (`2G`), `dd`, `u`
+- `3gg` (`3G`), `2dd`, `u`
+- `3gg` (`3G`), `dd`, `dd`, `"2p`, `"1p`
