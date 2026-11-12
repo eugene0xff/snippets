@@ -3,6 +3,3 @@ like a "cut and paste,"
 placing the deleted text elsewhere in the file.
 each time you delete a text block.
 mvoe
-
-
-
