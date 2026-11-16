@@ -1,23 +1,22 @@
-# kata "Inserting text"
+# exercise - Inserting text
 text:
-```  
+```
 With a screen editor you can
 scroll the page.
 With a screen editor you can
 move the cursor.
 ```
 
-kata:
-- ESC
-- `gg`, `w`, `a`, type "abc", ESC, `u`
-- `gg`, `w`, `A`, type "abc", ESC, `u`
-- `gg`, `w`, `i`, type "abc", ESC, `u`
-- `gg`, `w`, `I`, type "abc", ESC, `u`
+exercise:
+- Esc
+- `gg` (`1gg`) (`1G`), `w`, `a`, type "abc", Esc, `u`
+- `gg` (`1gg`) (`1G`), `w`, `A`, type "abc", Esc, `u`
+- `gg` (`1gg`) (`1G`), `w`, `i`, type "abc", Esc, `u`
+- `gg` (`1gg`) (`1G`), `w`, `I`, type "abc", Esc, `u`
 
-- `2gg`, `o`, type "abc", ESC, `u`
-- `2gg`, `O`, type "abc", ESC, `u`
+- `2gg` (`2G`), `o`, type "abc", Esc, `u`
+- `2gg` (`2G`), `O`, type "abc", Esc, `u`
 
-- `gg`, `w`, `s`, type "a", ESC
-= `gg`, `w`, `S`, type "With a screen editor you can", ESC
-- `gg`, `w`, `R`, type "a new screen editor you can", ESC
-
+- `gg` (`1gg`) (`1G`), `w`, `s`, type "a", Esc
+= `gg` (`1gg`) (`1G`), `w`, `S`, type "With a screen editor you can", Esc
+- `gg` (`1gg`) (`1G`), `w`, `R`, type "a new screen editor you can", Esc
