@@ -1,19 +1,16 @@
-# kata "Joining two lines with J"
+# Exercise - Joining two lines with J
 text:
-```  
+```
 With a
 screen editor
 you can
 scroll the page, move the cursor
 ```
 
-kata:
-- ESC
-- `gg`, `$`, `J`, `$`, `J`, `$`, `J`, `u`, `u`, `u`
-- `gg`, `$`, `j`, `3.`, `3u`
-- `gg`, `J`, `J`, `J`, `u`, `u`, `u`
-- `gg`, `J`, `3.`, `2u`
-- `gg`, `4J`, `u`
-
-
-
+exercise:
+- Esc
+- `gg` (`1gg`) (`1G`), `$`, `J`, `$`, `J`, `$`, `J`, `u`, `u`, `u`
+- `gg` (`1gg`) (`1G`), `$`, `j`, `3.`, `3u`
+- `gg` (`1gg`) (`1G`), `J`, `J`, `J`, `u`, `u`, `u`
+- `gg` (`1gg`) (`1G`), `J`, `3.`, `2u`
+- `gg` (`1gg`) (`1G`), `4J`, `u`
