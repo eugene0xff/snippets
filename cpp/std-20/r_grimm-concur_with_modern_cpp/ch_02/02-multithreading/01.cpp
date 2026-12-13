@@ -1,32 +1,32 @@
 #include <iostream>
 #include <thread>
 
-
-void helloFunc() {
-    std::cout << "hello from a func" << '\n';
+void helloFunction() {
+    std::cout << "Hello from a function." << '\n';
 }
 
-class HelloFuncObj {
-public:
-    void operator()() const {
-        std::cout << "hello from a func obj" << '\n';
-    }
+class HelloFunctionObject {
+    public:
+        void operator()() const {
+            std::cout << "Hello from a function object." << '\n';
+        }
 };
 
-
 int main() {
+
     std::cout << '\n';
 
-    std::thread t1(helloFunc);
+    std::thread t1(helloFunction);
 
-    HelloFuncObj helloFuncObj;
-    std::thread t2(helloFuncObj);
+    HelloFunctionObject helloFunctionObject;
+    std::thread t2(helloFunctionObject);
 
-    std::thread t3([] { std::cout << "hello from a lambda" << '\n'; });
+    std::thread t3([]{ std::cout << "Hello from a lambda." << '\n'; });
 
     t1.join();
     t2.join();
     t3.join();
 
     std::cout << '\n';
+
 }
