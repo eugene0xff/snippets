@@ -1,28 +1,32 @@
 #include <iostream>
-#include <stdexcept>
 #include <thread>
 #include <utility>
 
-
-class ScopedThread {
-    std::thread t_;
+class scoped_thread {
+std::thread t;
 public:
-    explicit ScopedThread(std::thread t) : t_(std::move(t)) {
-        if (not t_.joinable())
-            throw std::logic_error("no thread");
+    explicit scoped_thread(std::thread t_): t(std::move(t_)) {
+        if (!t.joinable()) throw std::logic_error("No thread");
     }
 
-    ~ScopedThread() { t_.join(); }
+    ~scoped_thread() {
+        t.join();
+    }
 
-    ScopedThread(ScopedThread&) = delete;
-    ScopedThread& operator=(ScopedThread const&) = delete;
+    scoped_thread(scoped_thread&) = delete;
+    scoped_thread& operator=(scoped_thread const&) = delete; 
 };
-
 
 int main() {
     std::cout << '\n';
 
-    ScopedThread(std::thread([] { std::cout << std::this_thread::get_id() << '\n'; }));
+    {
+        scoped_thread(std::thread([]{ std::cout << std::this_thread::get_id() << '\n'; }));
+    }
+
+    {
+        scoped_thread _(std::thread([]{ std::cout << std::this_thread::get_id() << '\n'; }));
+    }
 
     std::cout << '\n';
 }
